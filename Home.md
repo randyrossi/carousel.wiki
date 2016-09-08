@@ -1,2 +1,2 @@
 Welcome to the carousel wiki!
-![Sample Image](https://github.com/randyrossi/carousel)
+![Sample Image](http://i.imgur.com/Caiu45c.png)
